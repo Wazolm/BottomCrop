@@ -1,7 +1,9 @@
 package com.loge.bottomcrop;
 
 import android.app.AlertDialog;
+import android.content.Intent;
 import android.content.SharedPreferences;
+import android.net.Uri;
 import android.os.Bundle;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -47,9 +49,23 @@ public class SettingsActivity extends AppCompatActivity {
 
         findViewById(R.id.tv_setting_about).setOnClickListener(v -> {
             new AlertDialog.Builder(this)
-                    .setTitle(R.string.about_bottom_crop)
-                    .setMessage(R.string.about_v1)
-                    .setPositiveButton(R.string.confirm, null)
+                    .setTitle(getString(R.string.about_bottom_crop))
+                    // 在原有描述后面加上链接文本
+                    .setMessage(getString(R.string.about_v1) + "\n\nGitHub:\n" + getString(R.string.github_link))
+                    .setPositiveButton(getString(R.string.affirmative), null)
+                    // 添加一个中立的按钮用于跳转
+                    .setNeutralButton("GitHub", (dialog, which) -> {
+                        try {
+                            // 调用系统浏览器或 GitHub App 打开链接
+                            Intent intent = new Intent(
+                                    Intent.ACTION_VIEW,
+                                    Uri.parse(getString(R.string.github_link))
+                            );
+                            startActivity(intent);
+                        } catch (Exception e) {
+                            Toast.makeText(this, R.string.cannot_open_link, Toast.LENGTH_SHORT).show();
+                        }
+                    })
                     .show();
         });
     }

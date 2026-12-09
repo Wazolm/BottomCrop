@@ -53,4 +53,7 @@
     <string name="chinese_simplified">简体中文</string>
     <string name="english">英文</string>
     <string name="language">语言</string>
+
+    <string name="github_link">https://github.com/Wazolm/BottomCrop</string>
+    <string name="cannot_open_link">无法打开链接，请手动访问</string>
 </resources>
