@@ -2,7 +2,7 @@
 
 **English** | [简体中文](./README.md)
 
-**Bottom Crop** is a fully offline, lightweight Android application designed for batch cropping the bottom of images. It is perfect for removing unwanted UI elements, watermarks, or black bars from screenshots and videos in bulk.
+**Bottom Crop** is a fully offline, lightweight Android application designed for batch cropping the bottom of images. It is ideal for removing the extra portion below the subtitles in video screenshots in bulk, and can serve as a preparatory step before stitching long images.
 
 ## Features
 * **Fully Offline & Privacy-First**: No `INTERNET` permission requested. Zero data collection, zero ads.
