@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">底部裁剪</string>
+    <string name="select_images">选择图片 (最多 100 张)</string>
+    <string name="reselect_images">重新选择图片</string>
+    <string name="tip_click_image">点击一张图片设置底部裁剪比例</string>
+    <string name="clear_selected">清空已选图片</string>
+    <string name="privacy_policy">隐私说明</string>
+    <string name="settings">设置</string>
+
+    <string name="setting_color">调整分割线颜色</string>
+    <string name="setting_language">语言</string>
+    <string name="setting_about">关于</string>
+
+    <string name="cancel">取消</string>
+    <string name="crop_reference">裁剪参考图</string>
+    <string name="confirm">确定</string>
+    <string name="will_crop_50">将裁剪底部 50%</string>
+
+    <string name="processing">正在处理…</string>
+    <string name="return_main">返回主界面</string>
+
+    <string name="most_100_already_100">最多只能选择 100 张，已截取前 100 张</string>
+    <string name="clean_selected_image">清空已选图片</string>
+    <string name="dialog_offline_info">本应用（底部剪裁）为完全离线工具。\n\n
+        1. 未申请 INTERNET 权限，绝不收集、上传任何数据。\n
+        2. 图片处理完全在本地进行。\n
+        3. 所有处理后的图片仅保存在本地相册目录。</string>
+    <string name="affirmative">我知道了</string>
+    <string name="crop_confirmed">确认裁剪</string>
+    <string name="dialog_crop_info">将裁剪底部 %1$d%%，共 %2$d 张</string>
+    <string name="go_on">继续</string>
+    <string name="need_storage_to_save">需要存储权限才能保存图片</string>
+    <string name="press_again_to_exit">再按一次退出程序</string>
+
+    <string name="will_crop_p">将裁剪底部 %1$d%%</string>
+
+    <string name="process_complete">处理完成</string>
+    <string name="fail_list">失败列表:\n</string>
+    <string name="background_processing">正在后台处理中，请稍候…</string>
+    <string name="status_processing">正在处理: %1$s\n进度: %2$d / %3$d</string>
+    <string name="status_result">成功: %1$d 张\n失败: %2$d 张</string>
+
+    <string name="about_bottom_crop">关于底部剪裁</string>
+    <string name="about_v1">版本: 1.0\n\n一款完全离线的本地图片底部裁剪工具。\n不联网、不收集任何用户数据。</string>
+    <string name="red">红色</string>
+    <string name="green">绿色</string>
+    <string name="blue">蓝色</string>
+    <string name="yellow">黄色</string>
+    <string name="white">白色</string>
+    <string name="choose_line_color">选择分割线颜色</string>
+    <string name="toast_color_saved">颜色已保存为：%1$s</string>
+    <string name="follow_system">跟随系统</string>
+    <string name="chinese_simplified">简体中文</string>
+    <string name="english">英文</string>
+    <string name="language">语言</string>
+</resources>

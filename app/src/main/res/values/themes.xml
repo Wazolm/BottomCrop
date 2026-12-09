@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.底部剪裁" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 覆盖 Material 3 的默认主色调为蓝色 -->
+        <item name="colorPrimary">@color/blue_500</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/blue_200</item>
+        <item name="colorOnPrimaryContainer">@color/blue_700</item>
+
+        <!-- 可选：设置状态栏颜色（顶部通知栏区域）为深蓝 -->
+        <item name="android:statusBarColor">@color/blue_700</item>
+    </style>
+
+    <style name="Theme.BottomCrop" parent="Base.Theme.底部剪裁" />
+</resources>

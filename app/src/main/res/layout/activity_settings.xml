@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/settings"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/tv_setting_color"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:gravity="center_vertical"
+        android:text="@string/setting_color"
+        android:textSize="18sp" />
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#DDDDDD" />
+
+    <TextView
+        android:id="@+id/tv_setting_language"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:gravity="center_vertical"
+        android:text="@string/setting_language"
+        android:textSize="18sp" />
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#DDDDDD" />
+
+    <TextView
+        android:id="@+id/tv_setting_about"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:gravity="center_vertical"
+        android:text="@string/setting_about"
+        android:textSize="18sp" />
+
+</LinearLayout>
